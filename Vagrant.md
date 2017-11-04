@@ -17,6 +17,7 @@ Commands:
 * vagrant global-status --prune
 * vagrant plugin install {name}
 * vagrant plugin list
+* `vagrant rsync-auto` Will initilize the shared folder sync.
 
 vagrant plugins recommend:
 * hostmanager (1.2.2)
