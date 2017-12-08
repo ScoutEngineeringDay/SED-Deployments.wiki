@@ -6,6 +6,8 @@ This should be done by the command line of your choosing and more vagrant comman
 4. Install Virtual Box: https://www.virtualbox.org/wiki/Downloads
 5. Install Vagrant: https://www.vagrantup.com/
 6. Install Vagrant Virtualbox Guest Additions plugin: `vagrant plugin install vagrant-vbguest`
+7. Install Ansible: http://docs.ansible.com/ansible/latest/intro_installation.html
+8. Encrypt your Ansible variables as described in the wiki page on [Ansible Vault](https://github.com/ScoutEngineeringDay/SED-Deployments/wiki/Ansible-Vault)
 9. Start Vagrant: `vagrant up`
 11. Website should now be on localhost:8080
 
