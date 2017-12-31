@@ -4,7 +4,7 @@ To encrypt your Ansible variables file, you should execute commands similar to t
 cp ansible_playbooks/roles/sed/vars/dev.yml ansible_playbooks/roles/sed/vars/dev.vault.yml
 
 #Edit the variables as needed
-vim ansible_playbooks/roles/sed/vars/dev.vault.yml
+vi ansible_playbooks/roles/sed/vars/dev.vault.yml
 
 #Do the encryption.
 ansible-vault encrypt ansible_playbooks/roles/sed/vars/dev.vault.yml
